@@ -1,0 +1,168 @@
+body{
+    background-color: rgb(241, 237, 237);
+    color: rgb(9, 9, 9);
+    font-style: italic;
+}
+.container1{
+    background-color:rgb(222, 217, 218) ;
+    color: black;
+    
+    font-style:italic;
+    font-weight: 0px;
+    padding:0px;
+    margin:0px;
+}
+.text{
+    font-style: italic;
+    font-weight: 0px;
+    font-family:'Lucida Sans Regular';
+}
+
+.rose{
+    background-color:  rgb(191, 230, 230);
+    margin: 30px;
+    padding: 15px;
+    font-style: italic;
+    justify-content: center;
+    width: 230px;
+    height: 320px;
+    border: 2px;
+    border-radius: 20px;
+    color: black;
+    border-color: white;
+}
+.sun{
+    background-color: rgb(191, 230, 230);
+    justify-content: center;
+    margin:0px;
+    padding:5px ;
+    left: 30px;
+    font-style: italic;
+    width: 230px;
+    border: 2px;
+    border-radius: 20px;
+    color: black;
+    border-color: white;
+}
+.lilly{
+    background-color: rgb(191, 230, 230);
+    justify-content: center;
+    margin: 30px;
+    padding: 15px;
+    font-style: italic;
+    width: 230px;
+    border: 2px;
+    border-radius: 20px;
+    color: black;
+    border-color: white;
+}
+
+.product{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.flower{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+.product{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.orchid{
+    background-color:  rgb(191, 230, 230);
+    margin: 30px;
+    padding: 15px;
+    font-style: italic;
+    width: 230px;
+    justify-content: center;
+    border: 2px;
+    border-radius: 20px;
+    color: black;
+    border-color: white;
+}
+.lotus{
+    background-color:  rgb(191, 230, 230);
+    justify-content: center;
+     margin: 30px;
+    padding: 15px;
+    font-style: italic;
+    width: 230px;
+    border: 2px;
+    border-radius: 20px;
+    color: black;
+    border-color: white;
+
+    
+}
+.lavinder{
+    background-color: rgb(191, 230, 230);
+    justify-content: center;
+     margin: 30px;
+    padding: 15px;
+    font-style: italic;
+    width: 230px;
+    border: 2px;
+    border-radius: 20px;
+    color: black;
+    border-color: white;
+}
+.product1{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+button{
+    background-color: rgb(191, 170, 170);
+    border-color:rgb(191, 170, 170);
+}
+.flower{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.product1{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.anemone{
+    background-color:  rgb(191, 230, 230);
+    justify-content: center;
+     margin: 30px;
+    padding: 15px;
+    font-style: italic;
+    width: 230px;
+    border: 2px;
+    border-radius: 20px;
+    color: black;
+    border-color: white;
+
+}
+.carnation{
+    background-color:  rgb(191, 230, 230);
+    justify-content: center;
+     margin: 30px;
+    padding: 15px;
+    font-style: italic;
+    width: 230px;
+    border: 2px;
+    border-radius: 20px;
+    color: black;
+    border-color: white;
+}
+.dusty{
+    background-color:  rgb(191, 230, 230);
+    justify-content: center;
+     margin: 30px;
+    padding: 15px;
+    font-style: italic;
+    width: 230px;
+    border: 2px;
+    border-radius: 20px;
+    border-color: white;
+
+}
+   
+
+    
+
